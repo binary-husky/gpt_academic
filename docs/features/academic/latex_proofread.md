@@ -24,7 +24,7 @@
 |---------|---------|---------|
 | Windows | TeX Live | 从 [tug.org/texlive](https://tug.org/texlive/) 下载完整版安装程序 |
 | macOS | MacTeX | 从 [tug.org/mactex](https://tug.org/mactex/) 下载安装 |
-| Linux | TeX Live | `sudo apt-get install texlive-full`（Ubuntu/Debian） |
+| Linux | TeX Live | `sudo apt-get install texlive-full`（Ubuntu/Debian）、`sudo zypper install texlive-scheme-full`（openSUSE） |
 | Docker | 官方镜像 | GPT Academic 官方 Docker 镜像已内置完整 LaTeX 环境 |
 
 安装完成后，在终端运行 `pdflatex -version` 确认命令可用。如果提示找不到命令，可能需要将 LaTeX 的 bin 目录添加到系统 PATH 环境变量中。

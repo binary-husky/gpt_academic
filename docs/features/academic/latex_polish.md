@@ -71,6 +71,9 @@ GPT Academic 针对 LaTeX 项目提供两类处理功能：**基础处理**和**
     # Ubuntu/Debian
     sudo apt-get install texlive-full
 
+    # openSUSE
+    sudo zypper install texlive-scheme-full
+
     # 如果使用 Docker 部署 GPT Academic
     # 官方 Docker 镜像已内置 LaTeX 环境，无需额外配置
     ```
