@@ -30,6 +30,9 @@ sudo apt update && sudo apt install nginx
 # CentOS / RHEL
 sudo yum install nginx
 
+# SLES / openSUSE
+sudo zypper refresh && sudo zypper install nginx
+
 # 启动并设置开机自启
 sudo systemctl start nginx
 sudo systemctl enable nginx
@@ -131,6 +134,9 @@ sudo apt install certbot python3-certbot-nginx
 
 # CentOS / RHEL
 sudo yum install certbot python3-certbot-nginx
+
+# openSUSE
+sudo zypper install certbot python3-certbot-nginx
 ```
 
 然后执行证书申请命令，Certbot 会自动修改 Nginx 配置：
@@ -292,6 +298,9 @@ sudo apt install -y debian-keyring debian-archive-keyring apt-transport-https
 curl -1sLf 'https://dl.cloudsmith.io/public/caddy/stable/gpg.key' | sudo gpg --dearmor -o /usr/share/keyrings/caddy-stable-archive-keyring.gpg
 curl -1sLf 'https://dl.cloudsmith.io/public/caddy/stable/debian.deb.txt' | sudo tee /etc/apt/sources.list.d/caddy-stable.list
 sudo apt update && sudo apt install caddy
+
+# openSUSE
+sudo zypper install caddy
 ```
 
 创建 Caddyfile（通常位于 `/etc/caddy/Caddyfile`）：

@@ -24,7 +24,7 @@ Arxiv 论文翻译功能具有以下优势：
 
 !!! info "关于 LaTeX 环境"
     - **Windows 用户**：推荐安装 [MiKTeX](https://miktex.org/download) 或 [TeX Live](https://tug.org/texlive/)
-    - **Linux 用户**：执行 `sudo apt install texlive-full` 安装完整版
+    - **Linux 用户**：执行 `sudo apt install texlive-full`（Ubuntu/Debian）或 `sudo zypper install texlive-scheme-full`（openSUSE）安装完整版
     - **Docker 用户**：官方 Docker 镜像已内置 LaTeX 环境，无需额外配置
 
     如果不安装 LaTeX，翻译仍可正常进行，但只能获得翻译后的 `.tex` 源文件，无法生成 PDF。
