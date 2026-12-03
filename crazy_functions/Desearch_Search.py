@@ -8,6 +8,7 @@ from toolbox import CatchException, update_ui
 
 
 SEARCH_URL = "https://api.desearch.ai/search"
+MAX_QUERY_LENGTH = 2000
 
 
 def _is_source_url(url):
@@ -107,6 +108,8 @@ def Desearch网页搜索(txt, llm_kwargs, plugin_kwargs, chatbot, history, syste
     api_key = os.environ.get("DESEARCH_API_KEY", "").strip()
     if not query:
         chatbot.append((label, "请先在输入区输入搜索关键词或问题。"))
+    elif len(query) > MAX_QUERY_LENGTH:
+        chatbot.append((label, f"搜索内容不能超过 {MAX_QUERY_LENGTH} 个字符，请缩短后再试。"))
     elif not api_key:
         chatbot.append((label, "请在启动程序前设置环境变量 DESEARCH_API_KEY。"))
     else:
