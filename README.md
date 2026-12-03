@@ -293,6 +293,13 @@ P.S. 如果需要依赖Latex的插件功能，请见Wiki。另外，您也可以
 本项目的插件编写、调试难度很低，只要您具备一定的python基础知识，就可以仿照我们提供的模板实现自己的插件功能。
 详情请参考[函数插件指南](https://github.com/binary-husky/gpt_academic/wiki/%E5%87%BD%E6%95%B0%E6%8F%92%E4%BB%B6%E6%8C%87%E5%8D%97)。
 
+### III：Desearch 网页搜索
+
+1. 在 [Desearch 控制台](https://console.desearch.ai/) 创建 API 密钥。启动 GPT Academic 前，在服务端环境中设置 `DESEARCH_API_KEY`。
+2. 在输入区填写关键词或问题。在「函数插件区 → 更多函数插件」中选择「Desearch 网页搜索」，然后点击同名按钮查看网页标题、匹配片段和来源。
+3. 每次执行时，插件会将本次输入发送到 Desearch Search API。搜索按结果数量计费，有结果时至少按 10 条计费。共享部署使用服务端配置的密钥，能够执行该插件的用户会消耗该账户的额度。详见 [Desearch 计费说明](https://www.desearch.ai/docs/guide/introduction/pricing-and-billing)。
+4. 停用时，从服务端环境中移除 `DESEARCH_API_KEY` 并重启 GPT Academic。需要撤销密钥时，可在 Desearch 控制台操作。
+
 <br><br>
 
 # Updates
