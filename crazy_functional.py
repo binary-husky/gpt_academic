@@ -45,6 +45,7 @@ def get_crazy_functions():
     from crazy_functions.Latex_Function_Wrap import PDF_Localize
     from crazy_functions.Internet_GPT import 连接网络回答问题
     from crazy_functions.Internet_GPT_Wrap import NetworkGPT_Wrap
+    from crazy_functions.Desearch_Search import Desearch网页搜索
     from crazy_functions.Image_Generate import 图片生成_DALLE2, 图片生成_DALLE3, 图片修改_DALLE2
     from crazy_functions.Image_Generate_Wrap import ImageGen_Wrap
     from crazy_functions.SourceCode_Comment import 注释Python项目
@@ -249,6 +250,13 @@ def get_crazy_functions():
             # "Info": "连接网络回答问题（需要访问谷歌）| 输入参数是一个问题",
             "Function": HotReload(连接网络回答问题),
             "Class": NetworkGPT_Wrap     # 新一代插件需要注册Class
+        },
+        "Desearch 网页搜索": {
+            "Group": "对话",
+            "Color": "secondary",
+            "AsButton": False,
+            "Info": "使用 Desearch 搜索网页并显示来源 | 输入参数为搜索关键词或问题",
+            "Function": HotReload(Desearch网页搜索),
         },
         "历史上的今天": {
             "Group": "对话",
