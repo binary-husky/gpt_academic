@@ -2,12 +2,21 @@ from crazy_functions.ipc_fns.mp import run_in_subprocess_with_timeout
 from loguru import logger
 
 def force_breakdown(txt, limit, get_token_fn):
-    """ 当无法用标点、空行分割时，我们用最暴力的方法切割
-    """
-    for i in reversed(range(len(txt))):
-        if get_token_fn(txt[:i]) < limit:
-            return txt[:i], txt[i:]
-    return "Tiktoken未知错误", "Tiktoken未知错误"
+    """无法按标点或空行切分时，二分查找符合 token 限制的前缀。"""
+    left, right = 0, len(txt)
+    while left + 1 < right:
+        mid = (left + right) // 2
+        if get_token_fn(txt[:mid]) < limit:
+            left = mid
+        else:
+            right = mid
+
+    # 避免返回空前缀，导致下一轮重复切分相同的文本。
+    if left == 0:
+        if get_token_fn(txt[:1]) > limit:
+            raise ValueError("单个字符的 token 数超过切分上限")
+        left = 1
+    return txt[:left], txt[left:]
 
 
 def maintain_storage(remain_txt_to_cut, remain_txt_to_cut_storage):
