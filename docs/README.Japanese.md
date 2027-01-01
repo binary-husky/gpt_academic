@@ -11,7 +11,7 @@
 # <div align=center><img src="logo.png" width="40"> GPT 学術最適化 (GPT Academic)</div>
 
 **このプロジェクトが気に入った場合は、Starを付けてください。また、便利なショートカットキーまたはプラグインを作成した場合は、プルリクエストを歓迎します！**
-GPTを使用してこのプロジェクトを任意の言語に翻訳するには、[`multi_language.py`](multi_language.py)を読み込んで実行します（実験的な機能）。
+GPTを使用してこのプロジェクトを任意の言語に翻訳するには、[`multi_language.py`](../multi_language.py)を読み込んで実行します（実験的な機能）。
 
 > **注意**
 >
@@ -177,7 +177,7 @@ Python環境に詳しくないWindowsユーザーは、[リリース](https://gi
 4. その他の新しいデプロイプラットフォームや方法
     - Sealosを使用した[ワンクリックデプロイ](https://github.com/binary-husky/gpt_academic/issues/993)
     - WSL2（Windows Subsystem for Linux）の使用方法については、[デプロイwiki-2](https://github.com/binary-husky/gpt_academic/wiki/Getting-Started)を参照してください。
-    - サブパス（例：`http://localhost/subpath`）でFastAPIを実行する方法については、[FastAPIの実行方法](docs/WithFastapi.md)を参照してください。
+    - サブパス（例：`http://localhost/subpath`）でFastAPIを実行する方法については、[FastAPIの実行方法](WithFastapi.md)を参照してください。
 
 
 

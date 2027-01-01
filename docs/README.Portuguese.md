@@ -10,7 +10,7 @@
 # <div align=center><img src="logo.png" width="40"> GPT Acadêmico</div>
 
 **Se você gosta deste projeto, por favor, dê uma estrela nele. Se você inventou atalhos de teclado ou plugins úteis, fique à vontade para criar pull requests!**
-Para traduzir este projeto para qualquer idioma utilizando o GPT, leia e execute [`multi_language.py`](multi_language.py) (experimental).
+Para traduzir este projeto para qualquer idioma utilizando o GPT, leia e execute [`multi_language.py`](../multi_language.py) (experimental).
 
 > **Nota**
 >
@@ -191,7 +191,7 @@ Consulte o [wiki de implantação em servidor em nuvem](https://github.com/binar
 4. Algumas novas plataformas ou métodos de implantação
     - Use Sealos [implantação com um clique](https://github.com/binary-husky/gpt_academic/issues/993).
     - Use o WSL2 (Subsistema do Windows para Linux). Consulte [wiki de implantação](https://github.com/binary-husky/gpt_academic/wiki/%E4%BD%BF%E7%94%A8WSL2%EF%BC%88Windows-Subsystem-for-Linux-%E5%AD%90%E7%B3%BB%E7%BB%9F%EF%BC%89%E9%83%A8%E7%BD%B2).
-    - Como executar em um subdiretório da URL (como `http://localhost/subpath`). Consulte [instruções de execução com o FastAPI](docs/WithFastapi.md)
+    - Como executar em um subdiretório da URL (como `http://localhost/subpath`). Consulte [instruções de execução com o FastAPI](WithFastapi.md)
 
 
 
