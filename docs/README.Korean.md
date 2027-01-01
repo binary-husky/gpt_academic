@@ -13,7 +13,7 @@
 # <div align=center><img src="logo.png" width="40"> GPT 학술 최적화 (GPT Academic)</div>
 
 **이 프로젝트가 마음에 드신다면, Star를 부탁드립니다. 편리한 단축키나 플러그인을 발견하셨다면 Pull Request를 환영합니다!**
-GPT를 사용하여 이 프로젝트를 임의의 언어로 번역하려면 [`multi_language.py`](multi_language.py)를 읽고 실행하십시오 (실험적).
+GPT를 사용하여 이 프로젝트를 임의의 언어로 번역하려면 [`multi_language.py`](../multi_language.py)를 읽고 실행하십시오 (실험적).
 
 
 > **참고**
@@ -197,7 +197,7 @@ Please visit the [cloud server remote deployment wiki](https://github.com/binary
 4. Some new deployment platforms or methods
    - Use Sealos for [one-click deployment](https://github.com/binary-husky/gpt_academic/issues/993).
    - Use WSL2 (Windows Subsystem for Linux). Please visit [deployment wiki-2](https://github.com/binary-husky/gpt_academic/wiki/%E4%BD%BF%E7%94%A8WSL2%EF%BC%88Windows-Subsystem-for-Linux-%E5%AD%90%E7%B3%BB%E7%BB%9F%EF%BC%89%E9%83%A8%E7%BD%B2)
-   - How to run in a subpath (such as `http://localhost/subpath`). Please refer to [FastAPI running instructions](docs/WithFastapi.md)
+   - How to run in a subpath (such as `http://localhost/subpath`). Please refer to [FastAPI running instructions](WithFastapi.md)
 
 
 

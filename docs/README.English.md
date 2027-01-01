@@ -11,7 +11,7 @@
 # <div align=center><img src="logo.png" width="40"> GPT Academic Optimization</div>
 
 **If you like this project, please give it a Star.**
-To translate this project to arbitrary language with GPT, read and run [`multi_language.py`](multi_language.py) (experimental).
+To translate this project to arbitrary language with GPT, read and run [`multi_language.py`](../multi_language.py) (experimental).
 
 > **Note**
 >
@@ -193,7 +193,7 @@ Please visit [Cloud Server Remote Deployment Wiki](https://github.com/binary-hus
 4. Some new deployment platforms or methods
     - Use Sealos [to deploy with one click](https://github.com/binary-husky/gpt_academic/issues/993).
     - Use WSL2 (Windows Subsystem for Linux). Please refer to [Deployment Wiki-2](https://github.com/binary-husky/gpt_academic/wiki/%E4%BD%BF%E7%94%A8WSL2%EF%BC%88Windows-Subsystem-for-Linux-%E5%AD%90%E7%B3%BB%E7%BB%9F%EF%BC%89%E9%83%A8%E7%BD%B2)
-    - How to run under a subpath (such as `http://localhost/subpath`). Please visit [FastAPI Run Instructions](docs/WithFastapi.md)
+    - How to run under a subpath (such as `http://localhost/subpath`). Please visit [FastAPI Run Instructions](WithFastapi.md)
 
 
 

@@ -13,7 +13,7 @@
 **Si vous aimez ce projet, merci de lui donner une étoile ; si vous avez inventé des raccourcis ou des plugins utiles, n'hésitez pas à envoyer des demandes d'extraction !**
 
 Si vous aimez ce projet, veuillez lui donner une étoile.
-Pour traduire ce projet dans une langue arbitraire avec GPT, lisez et exécutez [`multi_language.py`](multi_language.py) (expérimental).
+Pour traduire ce projet dans une langue arbitraire avec GPT, lisez et exécutez [`multi_language.py`](../multi_language.py) (expérimental).
 
 > **Remarque**
 >
@@ -189,7 +189,7 @@ Please visit the [cloud server remote deployment wiki](https://github.com/binary
 4. Some new deployment platforms or methods
     - Use Sealos [one-click deployment](https://github.com/binary-husky/gpt_academic/issues/993).
     - Use WSL2 (Windows Subsystem for Linux). Please visit the [deployment wiki-2](https://github.com/binary-husky/gpt_academic/wiki/%E4%BD%BF%E7%94%A8WSL2%EF%BC%88Windows-Subsystem-for-Linux-%E5%AD%90%E7%B3%BB%E7%BB%9F%EF%BC%89%E9%83%A8%E7%BD%B2)
-    - How to run under a subpath (such as `http://localhost/subpath`). Please see [FastAPI running instructions](docs/WithFastapi.md)
+    - How to run under a subpath (such as `http://localhost/subpath`). Please see [FastAPI running instructions](WithFastapi.md)
 
 
 

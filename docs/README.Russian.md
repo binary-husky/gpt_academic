@@ -11,7 +11,7 @@
 # <div align=center><img src="logo.png" width="40"> GPT Academic (GPT Академический)</div>
 
 **Если вам нравится этот проект, пожалуйста, поставьте звезду; если у вас есть удобные горячие клавиши или плагины, приветствуются pull requests!**
-Чтобы перевести этот проект на произвольный язык с помощью GPT, прочтите и выполните [`multi_language.py`](multi_language.py) (экспериментально).
+Чтобы перевести этот проект на произвольный язык с помощью GPT, прочтите и выполните [`multi_language.py`](../multi_language.py) (экспериментально).
 
 > **Примечание**
 >
@@ -193,7 +193,7 @@ docker-compose up
 4. Некоторые новые платформы или методы развертывания
     - Использование Sealos [для однократного развертывания](https://github.com/binary-husky/gpt_academic/issues/993)
     - Использование WSL2 (Windows Subsystem for Linux). См. [Руководство развертывания-2](https://github.com/binary-husky/gpt_academic/wiki/Using-WSL2-for-deployment)
-    - Как запустить на вложенном URL-адресе (например, `http://localhost/subpath`). См. [Инструкции по работе с FastAPI](docs/WithFastapi.md)
+    - Как запустить на вложенном URL-адресе (например, `http://localhost/subpath`). См. [Инструкции по работе с FastAPI](WithFastapi.md)
 
 
 

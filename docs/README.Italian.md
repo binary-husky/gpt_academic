@@ -13,7 +13,7 @@
 **Se ti piace questo progetto, per favore dagli una stella; se hai idee o plugin utili, fai una pull request!**
 
 Se ti piace questo progetto, dagli una stella.
-Per tradurre questo progetto in qualsiasi lingua con GPT, leggi ed esegui [`multi_language.py`](multi_language.py) (sperimentale).
+Per tradurre questo progetto in qualsiasi lingua con GPT, leggi ed esegui [`multi_language.py`](../multi_language.py) (sperimentale).
 
 > **Nota**
 >
@@ -195,7 +195,7 @@ Visita la [pagina Wiki sull'installazione del server cloud remoto](https://githu
 4. Altre nuove piattaforme o metodi di distribuzione:
     - Uso di Sealos per il [deployment con un clic](https://github.com/binary-husky/gpt_academic/issues/993).
     - Uso di WSL2 (Windows Subsystem for Linux). Vedi [Guida all'installazione](https://github.com/binary-husky/gpt_academic/wiki/使用WSL2（Windows-Subsystem-for-Linux-子系统）部署) per maggiori informazioni.
-    - Funzionamento su un sotto-percorso URL (`http://localhost/subpath`). Vedi [istruzioni FastAPI](docs/WithFastapi.md) per maggiori dettagli.
+    - Funzionamento su un sotto-percorso URL (`http://localhost/subpath`). Vedi [istruzioni FastAPI](WithFastapi.md) per maggiori dettagli.
 
 
 
